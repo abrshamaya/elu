@@ -1,0 +1,358 @@
+[
+  {
+    "id": "room-001",
+    "hallId": "hall-001",
+    "floorId": "floor-001",
+    "roomNumber": "101",
+    "roomType": "double",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 180,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": false,
+      "ensuite": false,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "available",
+    "rate": 1200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-002",
+    "hallId": "hall-001",
+    "floorId": "floor-001",
+    "roomNumber": "102",
+    "roomType": "double",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 180,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": false,
+      "ensuite": false,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "available",
+    "rate": 1200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-003",
+    "hallId": "hall-001",
+    "floorId": "floor-001",
+    "roomNumber": "103",
+    "roomType": "single",
+    "capacity": 1,
+    "bedCount": 1,
+    "squareFootage": 120,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "ensuite": false,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "available",
+    "rate": 1500,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-004",
+    "hallId": "hall-001",
+    "floorId": "floor-002",
+    "roomNumber": "201",
+    "roomType": "double",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 180,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": false,
+      "ensuite": false,
+      "quiet": true,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "assigned",
+    "rate": 1200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-005",
+    "hallId": "hall-001",
+    "floorId": "floor-002",
+    "roomNumber": "202",
+    "roomType": "double",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 180,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": false,
+      "ensuite": false,
+      "quiet": true,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "available",
+    "rate": 1200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-006",
+    "hallId": "hall-002",
+    "floorId": "floor-005",
+    "roomNumber": "101",
+    "roomType": "suite",
+    "capacity": 4,
+    "bedCount": 4,
+    "squareFootage": 400,
+    "amenities": [
+      "Private bathroom",
+      "Kitchenette",
+      "Living area",
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "ensuite": true,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser",
+      "Sofa",
+      "Coffee table"
+    ],
+    "status": "available",
+    "rate": 1800,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-007",
+    "hallId": "hall-002",
+    "floorId": "floor-005",
+    "roomNumber": "102",
+    "roomType": "suite",
+    "capacity": 4,
+    "bedCount": 4,
+    "squareFootage": 400,
+    "amenities": [
+      "Private bathroom",
+      "Kitchenette",
+      "Living area",
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "ensuite": true,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser",
+      "Sofa",
+      "Coffee table"
+    ],
+    "status": "assigned",
+    "rate": 1800,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-008",
+    "hallId": "hall-003",
+    "floorId": "floor-008",
+    "roomNumber": "101",
+    "roomType": "apartment",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 600,
+    "amenities": [
+      "Full kitchen",
+      "Private bathroom",
+      "Living room",
+      "Balcony",
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "ensuite": true,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Full bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser",
+      "Sofa",
+      "Coffee table",
+      "Dining table",
+      "Chairs"
+    ],
+    "status": "available",
+    "rate": 2200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-009",
+    "hallId": "hall-003",
+    "floorId": "floor-008",
+    "roomNumber": "102",
+    "roomType": "apartment",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 600,
+    "amenities": [
+      "Full kitchen",
+      "Private bathroom",
+      "Living room",
+      "Balcony",
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "ensuite": true,
+      "quiet": false,
+      "substanceFree": false
+    },
+    "furniture": [
+      "Full bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser",
+      "Sofa",
+      "Coffee table",
+      "Dining table",
+      "Chairs"
+    ],
+    "status": "out-of-service",
+    "rate": 2200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "room-010",
+    "hallId": "hall-001",
+    "floorId": "floor-003",
+    "roomNumber": "301",
+    "roomType": "double",
+    "capacity": 2,
+    "bedCount": 2,
+    "squareFootage": 180,
+    "amenities": [
+      "Desk",
+      "Chair",
+      "Wardrobe",
+      "Window"
+    ],
+    "features": {
+      "adaCompliant": false,
+      "ensuite": false,
+      "quiet": false,
+      "substanceFree": true
+    },
+    "furniture": [
+      "Twin XL bed",
+      "Desk",
+      "Desk chair",
+      "Wardrobe",
+      "Dresser"
+    ],
+    "status": "on-hold",
+    "rate": 1200,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  }
+]

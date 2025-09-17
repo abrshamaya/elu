@@ -1,0 +1,218 @@
+[
+  {
+    "id": "audit-001",
+    "timestamp": "2024-01-15T10:30:00Z",
+    "userId": "student-001",
+    "action": "user.login",
+    "details": {
+      "username": "student",
+      "role": "student"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/login",
+    "ipAddress": "192.168.1.100"
+  },
+  {
+    "id": "audit-002",
+    "timestamp": "2024-01-15T10:35:00Z",
+    "userId": "student-001",
+    "action": "applications.create",
+    "details": {
+      "applicationId": "app-001",
+      "academicYear": "2024-2025",
+      "semester": "Fall"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/applications/new",
+    "ipAddress": "192.168.1.100"
+  },
+  {
+    "id": "audit-003",
+    "timestamp": "2024-01-15T14:30:00Z",
+    "userId": "student-001",
+    "action": "maintenance.create",
+    "details": {
+      "workOrderId": "wo-001",
+      "title": "Broken door lock",
+      "priority": "high"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/maintenance/new",
+    "ipAddress": "192.168.1.100"
+  },
+  {
+    "id": "audit-004",
+    "timestamp": "2024-01-16T08:00:00Z",
+    "userId": "student-002",
+    "action": "maintenance.create",
+    "details": {
+      "workOrderId": "wo-002",
+      "title": "Heating not working",
+      "priority": "urgent"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/maintenance/new",
+    "ipAddress": "192.168.1.101"
+  },
+  {
+    "id": "audit-005",
+    "timestamp": "2024-01-16T09:15:00Z",
+    "userId": "facilities-001",
+    "action": "workorders.update",
+    "details": {
+      "workOrderId": "wo-001",
+      "status": "in-progress",
+      "assignedTo": "facilities-001"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/maintenance",
+    "ipAddress": "192.168.1.102"
+  },
+  {
+    "id": "audit-006",
+    "timestamp": "2024-01-16T15:00:00Z",
+    "userId": "facilities-001",
+    "action": "workorders.update",
+    "details": {
+      "workOrderId": "wo-001",
+      "status": "completed",
+      "completionTime": "2024-01-16T15:00:00Z"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/maintenance",
+    "ipAddress": "192.168.1.102"
+  },
+  {
+    "id": "audit-007",
+    "timestamp": "2024-01-16T23:30:00Z",
+    "userId": "ra-001",
+    "action": "incidents.create",
+    "details": {
+      "incidentId": "inc-001",
+      "title": "Noise complaint",
+      "category": "conduct",
+      "severity": "low"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/incidents/new",
+    "ipAddress": "192.168.1.103"
+  },
+  {
+    "id": "audit-008",
+    "timestamp": "2024-01-17T02:15:00Z",
+    "userId": "ra-001",
+    "action": "incidents.create",
+    "details": {
+      "incidentId": "inc-002",
+      "title": "Unauthorized guest",
+      "category": "conduct",
+      "severity": "medium"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/incidents/new",
+    "ipAddress": "192.168.1.103"
+  },
+  {
+    "id": "audit-009",
+    "timestamp": "2024-01-17T08:00:00Z",
+    "userId": "facilities-001",
+    "action": "incidents.create",
+    "details": {
+      "incidentId": "inc-003",
+      "title": "Property damage",
+      "category": "conduct",
+      "severity": "high"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/incidents/new",
+    "ipAddress": "192.168.1.102"
+  },
+  {
+    "id": "audit-010",
+    "timestamp": "2024-01-17T11:20:00Z",
+    "userId": "ra-001",
+    "action": "maintenance.create",
+    "details": {
+      "workOrderId": "wo-004",
+      "title": "WiFi connectivity issues",
+      "priority": "high"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/maintenance/new",
+    "ipAddress": "192.168.1.103"
+  },
+  {
+    "id": "audit-011",
+    "timestamp": "2024-01-18T10:00:00Z",
+    "userId": "ra-001",
+    "action": "guestpasses.create",
+    "details": {
+      "guestPassId": "guest-004",
+      "guestName": "Lisa Miller",
+      "hostStudentId": "student-004",
+      "passType": "day"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/access",
+    "ipAddress": "192.168.1.103"
+  },
+  {
+    "id": "audit-012",
+    "timestamp": "2024-01-18T21:30:00Z",
+    "userId": "ra-001",
+    "action": "messages.create",
+    "details": {
+      "messageId": "msg-004",
+      "title": "Quiet Hours Reminder",
+      "type": "reminder",
+      "recipients": "floor-002"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/communications/new",
+    "ipAddress": "192.168.1.103"
+  },
+  {
+    "id": "audit-013",
+    "timestamp": "2024-01-20T09:15:00Z",
+    "userId": "director-001",
+    "action": "applications.update",
+    "details": {
+      "applicationId": "app-002",
+      "status": "approved",
+      "reviewedBy": "director-001"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/applications/app-002",
+    "ipAddress": "192.168.1.104"
+  },
+  {
+    "id": "audit-014",
+    "timestamp": "2024-01-20T09:15:00Z",
+    "userId": "director-001",
+    "action": "assignments.create",
+    "details": {
+      "assignmentId": "assign-001",
+      "studentId": "student-001",
+      "roomId": "room-004",
+      "bedId": "bed-006"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/assignments/new",
+    "ipAddress": "192.168.1.104"
+  },
+  {
+    "id": "audit-015",
+    "timestamp": "2024-01-20T09:15:00Z",
+    "userId": "director-001",
+    "action": "assignments.create",
+    "details": {
+      "assignmentId": "assign-002",
+      "studentId": "student-002",
+      "roomId": "room-004",
+      "bedId": "bed-007"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "url": "http://localhost:3000/#/assignments/new",
+    "ipAddress": "192.168.1.104"
+  }
+]

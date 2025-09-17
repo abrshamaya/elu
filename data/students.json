@@ -1,0 +1,362 @@
+[
+  {
+    "id": "student-001",
+    "studentId": "2024001",
+    "firstName": "Emma",
+    "lastName": "Williams",
+    "email": "emma.williams@student.elu.edu",
+    "phone": "+1-555-0101",
+    "dateOfBirth": "2002-03-15",
+    "gender": "female",
+    "classYear": "2024",
+    "major": "Computer Science",
+    "gpa": 3.8,
+    "address": {
+      "street": "123 Main St",
+      "city": "Springfield",
+      "state": "IL",
+      "zipCode": "62701",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "John Williams",
+      "relationship": "Father",
+      "phone": "+1-555-0102",
+      "email": "john.williams@email.com"
+    },
+    "medicalInfo": {
+      "allergies": ["Peanuts"],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": ["Vegetarian"]
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-002",
+    "studentId": "2024002",
+    "firstName": "James",
+    "lastName": "Brown",
+    "email": "james.brown@student.elu.edu",
+    "phone": "+1-555-0103",
+    "dateOfBirth": "2001-07-22",
+    "gender": "male",
+    "classYear": "2024",
+    "major": "Business Administration",
+    "gpa": 3.6,
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Chicago",
+      "state": "IL",
+      "zipCode": "60601",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Sarah Brown",
+      "relationship": "Mother",
+      "phone": "+1-555-0104",
+      "email": "sarah.brown@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-003",
+    "studentId": "2024003",
+    "firstName": "Sophia",
+    "lastName": "Davis",
+    "email": "sophia.davis@student.elu.edu",
+    "phone": "+1-555-0105",
+    "dateOfBirth": "2003-11-08",
+    "gender": "female",
+    "classYear": "2025",
+    "major": "Psychology",
+    "gpa": 3.9,
+    "address": {
+      "street": "789 Pine St",
+      "city": "Peoria",
+      "state": "IL",
+      "zipCode": "61602",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Michael Davis",
+      "relationship": "Father",
+      "phone": "+1-555-0106",
+      "email": "michael.davis@email.com"
+    },
+    "medicalInfo": {
+      "allergies": ["Shellfish"],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-004",
+    "studentId": "2024004",
+    "firstName": "Alexander",
+    "lastName": "Miller",
+    "email": "alexander.miller@student.elu.edu",
+    "phone": "+1-555-0107",
+    "dateOfBirth": "2002-05-14",
+    "gender": "male",
+    "classYear": "2024",
+    "major": "Engineering",
+    "gpa": 3.7,
+    "address": {
+      "street": "321 Elm St",
+      "city": "Rockford",
+      "state": "IL",
+      "zipCode": "61101",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Lisa Miller",
+      "relationship": "Mother",
+      "phone": "+1-555-0108",
+      "email": "lisa.miller@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": ["Asthma"],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-005",
+    "studentId": "2024005",
+    "firstName": "Olivia",
+    "lastName": "Wilson",
+    "email": "olivia.wilson@student.elu.edu",
+    "phone": "+1-555-0109",
+    "dateOfBirth": "2003-09-30",
+    "gender": "female",
+    "classYear": "2025",
+    "major": "Biology",
+    "gpa": 3.8,
+    "address": {
+      "street": "654 Maple Ave",
+      "city": "Bloomington",
+      "state": "IL",
+      "zipCode": "61701",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Robert Wilson",
+      "relationship": "Father",
+      "phone": "+1-555-0110",
+      "email": "robert.wilson@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": ["Gluten-free"]
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-006",
+    "studentId": "2024006",
+    "firstName": "William",
+    "lastName": "Moore",
+    "email": "william.moore@student.elu.edu",
+    "phone": "+1-555-0111",
+    "dateOfBirth": "2001-12-03",
+    "gender": "male",
+    "classYear": "2024",
+    "major": "Mathematics",
+    "gpa": 3.9,
+    "address": {
+      "street": "987 Cedar St",
+      "city": "Champaign",
+      "state": "IL",
+      "zipCode": "61820",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Jennifer Moore",
+      "relationship": "Mother",
+      "phone": "+1-555-0112",
+      "email": "jennifer.moore@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-007",
+    "studentId": "2024007",
+    "firstName": "Ava",
+    "lastName": "Taylor",
+    "email": "ava.taylor@student.elu.edu",
+    "phone": "+1-555-0113",
+    "dateOfBirth": "2002-08-17",
+    "gender": "female",
+    "classYear": "2024",
+    "major": "English Literature",
+    "gpa": 3.6,
+    "address": {
+      "street": "147 Birch Ln",
+      "city": "Evanston",
+      "state": "IL",
+      "zipCode": "60201",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "David Taylor",
+      "relationship": "Father",
+      "phone": "+1-555-0114",
+      "email": "david.taylor@email.com"
+    },
+    "medicalInfo": {
+      "allergies": ["Dust"],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-008",
+    "studentId": "2024008",
+    "firstName": "Benjamin",
+    "lastName": "Anderson",
+    "email": "benjamin.anderson@student.elu.edu",
+    "phone": "+1-555-0115",
+    "dateOfBirth": "2003-01-25",
+    "gender": "male",
+    "classYear": "2025",
+    "major": "Chemistry",
+    "gpa": 3.7,
+    "address": {
+      "street": "258 Spruce St",
+      "city": "Decatur",
+      "state": "IL",
+      "zipCode": "62521",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Maria Anderson",
+      "relationship": "Mother",
+      "phone": "+1-555-0116",
+      "email": "maria.anderson@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-009",
+    "studentId": "2024009",
+    "firstName": "Isabella",
+    "lastName": "Thomas",
+    "email": "isabella.thomas@student.elu.edu",
+    "phone": "+1-555-0117",
+    "dateOfBirth": "2002-06-12",
+    "gender": "female",
+    "classYear": "2024",
+    "major": "Art History",
+    "gpa": 3.8,
+    "address": {
+      "street": "369 Willow Way",
+      "city": "Carbondale",
+      "state": "IL",
+      "zipCode": "62901",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Christopher Thomas",
+      "relationship": "Father",
+      "phone": "+1-555-0118",
+      "email": "christopher.thomas@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": ["Vegan"]
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "student-010",
+    "studentId": "2024010",
+    "firstName": "Lucas",
+    "lastName": "Jackson",
+    "email": "lucas.jackson@student.elu.edu",
+    "phone": "+1-555-0119",
+    "dateOfBirth": "2001-10-28",
+    "gender": "male",
+    "classYear": "2024",
+    "major": "Physics",
+    "gpa": 3.9,
+    "address": {
+      "street": "741 Poplar Dr",
+      "city": "Normal",
+      "state": "IL",
+      "zipCode": "61761",
+      "country": "USA"
+    },
+    "emergencyContact": {
+      "name": "Amanda Jackson",
+      "relationship": "Mother",
+      "phone": "+1-555-0120",
+      "email": "amanda.jackson@email.com"
+    },
+    "medicalInfo": {
+      "allergies": [],
+      "medications": [],
+      "conditions": [],
+      "dietaryRestrictions": []
+    },
+    "status": "active",
+    "enrollmentDate": "2024-01-15T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  }
+]

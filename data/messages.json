@@ -1,0 +1,155 @@
+[
+  {
+    "id": "msg-001",
+    "title": "Welcome to ELU Housing",
+    "content": "Welcome to ELU Housing! We're excited to have you as part of our residential community. Please review the housing policies and important dates for the upcoming semester.",
+    "type": "announcement",
+    "priority": "normal",
+    "status": "sent",
+    "senderId": "director-001",
+    "senderName": "Sarah Johnson",
+    "recipients": {
+      "type": "all_students",
+      "count": 150
+    },
+    "channels": ["email", "sms"],
+    "templateId": "welcome-template",
+    "scheduledAt": "2024-01-15T09:00:00Z",
+    "sentAt": "2024-01-15T09:00:00Z",
+    "deliveryStats": {
+      "email": {
+        "sent": 150,
+        "delivered": 148,
+        "opened": 142,
+        "clicked": 89
+      },
+      "sms": {
+        "sent": 150,
+        "delivered": 150,
+        "opened": 150
+      }
+    },
+    "createdAt": "2024-01-15T08:30:00Z",
+    "updatedAt": "2024-01-15T09:00:00Z"
+  },
+  {
+    "id": "msg-002",
+    "title": "Room Selection Opens Tomorrow",
+    "content": "Room selection for the Fall 2024 semester opens tomorrow at 9:00 AM. Please log into the housing portal to make your selection.",
+    "type": "reminder",
+    "priority": "high",
+    "status": "sent",
+    "senderId": "director-001",
+    "senderName": "Sarah Johnson",
+    "recipients": {
+      "type": "hall",
+      "hallId": "hall-001",
+      "count": 50
+    },
+    "channels": ["email", "push"],
+    "templateId": "room-selection-template",
+    "scheduledAt": "2024-01-20T08:00:00Z",
+    "sentAt": "2024-01-20T08:00:00Z",
+    "deliveryStats": {
+      "email": {
+        "sent": 50,
+        "delivered": 50,
+        "opened": 48,
+        "clicked": 35
+      },
+      "push": {
+        "sent": 50,
+        "delivered": 50,
+        "opened": 45
+      }
+    },
+    "createdAt": "2024-01-20T07:30:00Z",
+    "updatedAt": "2024-01-20T08:00:00Z"
+  },
+  {
+    "id": "msg-003",
+    "title": "Maintenance Request Update",
+    "content": "Your maintenance request #wo-001 has been completed. Please let us know if you need any follow-up assistance.",
+    "type": "notification",
+    "priority": "normal",
+    "status": "sent",
+    "senderId": "facilities-001",
+    "senderName": "David Rodriguez",
+    "recipients": {
+      "type": "student",
+      "studentId": "student-001",
+      "count": 1
+    },
+    "channels": ["email"],
+    "templateId": "maintenance-complete-template",
+    "scheduledAt": "2024-01-16T15:00:00Z",
+    "sentAt": "2024-01-16T15:00:00Z",
+    "deliveryStats": {
+      "email": {
+        "sent": 1,
+        "delivered": 1,
+        "opened": 1,
+        "clicked": 0
+      }
+    },
+    "createdAt": "2024-01-16T14:45:00Z",
+    "updatedAt": "2024-01-16T15:00:00Z"
+  },
+  {
+    "id": "msg-004",
+    "title": "Quiet Hours Reminder",
+    "content": "A friendly reminder that quiet hours are in effect from 10 PM to 8 AM. Please be considerate of your neighbors.",
+    "type": "reminder",
+    "priority": "normal",
+    "status": "scheduled",
+    "senderId": "ra-001",
+    "senderName": "Michael Chen",
+    "recipients": {
+      "type": "floor",
+      "hallId": "hall-001",
+      "floorId": "floor-002",
+      "count": 25
+    },
+    "channels": ["push"],
+    "templateId": "quiet-hours-template",
+    "scheduledAt": "2024-01-18T21:45:00Z",
+    "sentAt": null,
+    "deliveryStats": null,
+    "createdAt": "2024-01-18T21:30:00Z",
+    "updatedAt": "2024-01-18T21:30:00Z"
+  },
+  {
+    "id": "msg-005",
+    "title": "Incident Report Follow-up",
+    "content": "This is a follow-up regarding incident #inc-002. Please schedule a meeting with the housing office to discuss the situation.",
+    "type": "notification",
+    "priority": "high",
+    "status": "sent",
+    "senderId": "director-001",
+    "senderName": "Sarah Johnson",
+    "recipients": {
+      "type": "student",
+      "studentId": "student-003",
+      "count": 1
+    },
+    "channels": ["email", "sms"],
+    "templateId": "incident-followup-template",
+    "scheduledAt": "2024-01-16T10:00:00Z",
+    "sentAt": "2024-01-16T10:00:00Z",
+    "deliveryStats": {
+      "email": {
+        "sent": 1,
+        "delivered": 1,
+        "opened": 1,
+        "clicked": 1
+      },
+      "sms": {
+        "sent": 1,
+        "delivered": 1,
+        "opened": 1
+      }
+    },
+    "createdAt": "2024-01-16T09:45:00Z",
+    "updatedAt": "2024-01-16T10:00:00Z"
+  }
+]

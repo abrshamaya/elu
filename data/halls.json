@@ -1,0 +1,112 @@
+[
+  {
+    "id": "hall-001",
+    "name": "Roosevelt Hall",
+    "description": "Traditional residence hall with double occupancy rooms",
+    "address": {
+      "street": "100 University Ave",
+      "city": "Springfield",
+      "state": "IL",
+      "zipCode": "62701"
+    },
+    "buildingType": "traditional",
+    "yearBuilt": 1965,
+    "capacity": 200,
+    "floors": 4,
+    "amenities": [
+      "Laundry facilities",
+      "Study lounges",
+      "Common kitchen",
+      "WiFi",
+      "Air conditioning"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "elevator": true,
+      "securitySystem": true,
+      "fireSafety": true
+    },
+    "contact": {
+      "manager": "Sarah Johnson",
+      "phone": "+1-555-0201",
+      "email": "sarah.johnson@elu.edu"
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "hall-002",
+    "name": "Lincoln Commons",
+    "description": "Modern suite-style living with private bathrooms",
+    "address": {
+      "street": "200 Campus Dr",
+      "city": "Springfield",
+      "state": "IL",
+      "zipCode": "62701"
+    },
+    "buildingType": "suite",
+    "yearBuilt": 2010,
+    "capacity": 150,
+    "floors": 3,
+    "amenities": [
+      "Private bathrooms",
+      "Kitchenettes",
+      "Study rooms",
+      "Fitness center",
+      "WiFi",
+      "Air conditioning"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "elevator": true,
+      "securitySystem": true,
+      "fireSafety": true
+    },
+    "contact": {
+      "manager": "Michael Chen",
+      "phone": "+1-555-0202",
+      "email": "michael.chen@elu.edu"
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "hall-003",
+    "name": "Grant Village",
+    "description": "Apartment-style living for upperclassmen",
+    "address": {
+      "street": "300 Student Way",
+      "city": "Springfield",
+      "state": "IL",
+      "zipCode": "62701"
+    },
+    "buildingType": "apartment",
+    "yearBuilt": 2015,
+    "capacity": 100,
+    "floors": 2,
+    "amenities": [
+      "Full kitchens",
+      "Private bedrooms",
+      "Living rooms",
+      "Balconies",
+      "WiFi",
+      "Air conditioning"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "elevator": false,
+      "securitySystem": true,
+      "fireSafety": true
+    },
+    "contact": {
+      "manager": "David Rodriguez",
+      "phone": "+1-555-0203",
+      "email": "david.rodriguez@elu.edu"
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  }
+]

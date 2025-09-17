@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELU Dormitory Management System</title>
+    <link rel="stylesheet" href="styles/app.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="header-container">
+            <div class="header-left">
+                <h1 class="logo">
+                    <a href="#/dashboard" aria-label="ELU Dormitory Management System">
+                        <span class="logo-icon">🏠</span>
+                        <span class="logo-text">ELU Housing</span>
+                    </a>
+                </h1>
+            </div>
+            
+            <nav class="header-nav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list" id="main-nav">
+                    <!-- Navigation items will be populated by JavaScript based on user role -->
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                
+                <div class="notification-center">
+                    <button class="notification-btn" id="notification-btn" aria-label="Notifications">
+                        <span class="notification-icon">🔔</span>
+                        <span class="notification-badge" id="notification-badge">0</span>
+                    </button>
+                </div>
+                
+                <div class="user-menu">
+                    <button class="user-btn" id="user-btn" aria-label="User menu">
+                        <span class="user-avatar" id="user-avatar">👤</span>
+                        <span class="user-name" id="user-name">Guest</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div class="user-dropdown" id="user-dropdown">
+                        <a href="#/profile" class="dropdown-item">Profile</a>
+                        <a href="#/settings" class="dropdown-item">Settings</a>
+                        <hr class="dropdown-divider">
+                        <button class="dropdown-item logout-btn" id="logout-btn">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Offline Banner -->
+    <div class="offline-banner" id="offline-banner" style="display: none;">
+        <span class="offline-icon">📡</span>
+        <span class="offline-text">You're offline. Some features may be limited.</span>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content" role="main">
+        <div class="content-container">
+            <!-- Loading Spinner -->
+            <div class="loading-spinner" id="loading-spinner" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+            
+            <!-- Route Content -->
+            <div id="route-content" class="route-content">
+                <!-- Content will be dynamically loaded here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Notification Panel -->
+    <div class="notification-panel" id="notification-panel" style="display: none;">
+        <div class="notification-header">
+            <h3>Notifications</h3>
+            <button class="close-btn" id="close-notifications">✕</button>
+        </div>
+        <div class="notification-list" id="notification-list">
+            <!-- Notifications will be populated here -->
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Modal Container -->
+    <div class="modal-container" id="modal-container"></div>
+
+    <!-- Scripts -->
+    <script src="scripts/state.js"></script>
+    <script src="scripts/auth.js"></script>
+    <script src="scripts/api.mock.js"></script>
+    <script src="scripts/router.js"></script>
+    <script src="components/modal.js"></script>
+    <script src="components/toast.js"></script>
+    <script src="components/table.js"></script>
+    <script src="components/form.js"></script>
+    <script src="components/notification.js"></script>
+    <script src="modules/dashboard.js"></script>
+    <script src="modules/housing-applications.js"></script>
+    <script src="modules/room-inventory.js"></script>
+    <script src="modules/assignments.js"></script>
+    <script src="modules/checkin-checkout.js"></script>
+    <script src="modules/maintenance.js"></script>
+    <script src="modules/conduct-incidents.js"></script>
+    <script src="modules/communications.js"></script>
+    <script src="modules/access-identity.js"></script>
+    <script src="modules/reporting.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

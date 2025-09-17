@@ -1,0 +1,179 @@
+[
+  {
+    "id": "floor-001",
+    "hallId": "hall-001",
+    "floorNumber": 1,
+    "name": "Roosevelt Hall - Floor 1",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Laundry room",
+      "Study lounge",
+      "Kitchenette"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-002",
+    "hallId": "hall-001",
+    "floorNumber": 2,
+    "name": "Roosevelt Hall - Floor 2",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study lounge",
+      "Kitchenette"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": true,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-003",
+    "hallId": "hall-001",
+    "floorNumber": 3,
+    "name": "Roosevelt Hall - Floor 3",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study lounge",
+      "Kitchenette"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": true
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-004",
+    "hallId": "hall-001",
+    "floorNumber": 4,
+    "name": "Roosevelt Hall - Floor 4",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study lounge",
+      "Kitchenette"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-005",
+    "hallId": "hall-002",
+    "floorNumber": 1,
+    "name": "Lincoln Commons - Floor 1",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study room",
+      "Fitness center"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-006",
+    "hallId": "hall-002",
+    "floorNumber": 2,
+    "name": "Lincoln Commons - Floor 2",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study room"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": true,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-007",
+    "hallId": "hall-002",
+    "floorNumber": 3,
+    "name": "Lincoln Commons - Floor 3",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Study room"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-008",
+    "hallId": "hall-003",
+    "floorNumber": 1,
+    "name": "Grant Village - Floor 1",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Community room"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "floor-009",
+    "hallId": "hall-003",
+    "floorNumber": 2,
+    "name": "Grant Village - Floor 2",
+    "capacity": 50,
+    "roomCount": 25,
+    "amenities": [
+      "Community room"
+    ],
+    "features": {
+      "adaCompliant": true,
+      "quietFloor": false,
+      "substanceFree": false
+    },
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  }
+]

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "wo-001",
+    "title": "Broken door lock",
+    "description": "Room 201 door lock is not working properly",
+    "category": "maintenance",
+    "priority": "high",
+    "status": "in-progress",
+    "hallId": "hall-001",
+    "roomId": "room-004",
+    "reportedBy": "student-001",
+    "assignedTo": "facilities-001",
+    "reportedAt": "2024-01-15T14:30:00Z",
+    "scheduledAt": "2024-01-16T09:00:00Z",
+    "startedAt": "2024-01-16T09:15:00Z",
+    "completedAt": null,
+    "estimatedDuration": 60,
+    "actualDuration": null,
+    "parts": [
+      {
+        "name": "Door lock mechanism",
+        "quantity": 1,
+        "cost": 45.00
+      }
+    ],
+    "labor": {
+      "hours": 1,
+      "rate": 25.00,
+      "total": 25.00
+    },
+    "totalCost": 70.00,
+    "notes": "Lock mechanism needs replacement",
+    "createdAt": "2024-01-15T14:30:00Z",
+    "updatedAt": "2024-01-16T09:15:00Z"
+  },
+  {
+    "id": "wo-002",
+    "title": "Heating not working",
+    "description": "Room temperature is too cold, heating system not functioning",
+    "category": "hvac",
+    "priority": "urgent",
+    "status": "scheduled",
+    "hallId": "hall-001",
+    "roomId": "room-001",
+    "reportedBy": "student-002",
+    "assignedTo": "facilities-001",
+    "reportedAt": "2024-01-16T08:00:00Z",
+    "scheduledAt": "2024-01-17T10:00:00Z",
+    "startedAt": null,
+    "completedAt": null,
+    "estimatedDuration": 120,
+    "actualDuration": null,
+    "parts": [],
+    "labor": {
+      "hours": 2,
+      "rate": 25.00,
+      "total": 50.00
+    },
+    "totalCost": 50.00,
+    "notes": "HVAC technician needed",
+    "createdAt": "2024-01-16T08:00:00Z",
+    "updatedAt": "2024-01-16T08:00:00Z"
+  },
+  {
+    "id": "wo-003",
+    "title": "Leaky faucet",
+    "description": "Bathroom faucet in suite 102 is dripping continuously",
+    "category": "plumbing",
+    "priority": "medium",
+    "status": "completed",
+    "hallId": "hall-002",
+    "roomId": "room-006",
+    "reportedBy": "student-003",
+    "assignedTo": "facilities-001",
+    "reportedAt": "2024-01-14T16:45:00Z",
+    "scheduledAt": "2024-01-15T14:00:00Z",
+    "startedAt": "2024-01-15T14:05:00Z",
+    "completedAt": "2024-01-15T14:45:00Z",
+    "estimatedDuration": 30,
+    "actualDuration": 40,
+    "parts": [
+      {
+        "name": "Faucet washer",
+        "quantity": 2,
+        "cost": 5.00
+      }
+    ],
+    "labor": {
+      "hours": 0.67,
+      "rate": 25.00,
+      "total": 16.75
+    },
+    "totalCost": 21.75,
+    "notes": "Washer replacement completed successfully",
+    "createdAt": "2024-01-14T16:45:00Z",
+    "updatedAt": "2024-01-15T14:45:00Z"
+  },
+  {
+    "id": "wo-004",
+    "title": "WiFi connectivity issues",
+    "description": "Intermittent WiFi connection in rooms 301-310",
+    "category": "technology",
+    "priority": "high",
+    "status": "new",
+    "hallId": "hall-001",
+    "roomId": null,
+    "reportedBy": "ra-001",
+    "assignedTo": null,
+    "reportedAt": "2024-01-17T11:20:00Z",
+    "scheduledAt": null,
+    "startedAt": null,
+    "completedAt": null,
+    "estimatedDuration": 180,
+    "actualDuration": null,
+    "parts": [],
+    "labor": {
+      "hours": 3,
+      "rate": 35.00,
+      "total": 105.00
+    },
+    "totalCost": 105.00,
+    "notes": "IT support needed for network diagnostics",
+    "createdAt": "2024-01-17T11:20:00Z",
+    "updatedAt": "2024-01-17T11:20:00Z"
+  },
+  {
+    "id": "wo-005",
+    "title": "Window won't close",
+    "description": "Window in room 202 is stuck open",
+    "category": "maintenance",
+    "priority": "medium",
+    "status": "on-hold",
+    "hallId": "hall-001",
+    "roomId": "room-005",
+    "reportedBy": "student-004",
+    "assignedTo": "facilities-001",
+    "reportedAt": "2024-01-16T19:30:00Z",
+    "scheduledAt": "2024-01-18T13:00:00Z",
+    "startedAt": null,
+    "completedAt": null,
+    "estimatedDuration": 45,
+    "actualDuration": null,
+    "parts": [
+      {
+        "name": "Window hardware",
+        "quantity": 1,
+        "cost": 25.00
+      }
+    ],
+    "labor": {
+      "hours": 0.75,
+      "rate": 25.00,
+      "total": 18.75
+    },
+    "totalCost": 43.75,
+    "notes": "Waiting for parts to arrive",
+    "createdAt": "2024-01-16T19:30:00Z",
+    "updatedAt": "2024-01-17T10:00:00Z"
+  }
+]

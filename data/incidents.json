@@ -1,0 +1,165 @@
+[
+  {
+    "id": "inc-001",
+    "title": "Noise complaint",
+    "description": "Excessive noise reported from room 201 after quiet hours",
+    "category": "conduct",
+    "severity": "low",
+    "status": "resolved",
+    "hallId": "hall-001",
+    "roomId": "room-004",
+    "reportedBy": "ra-001",
+    "reportedAt": "2024-01-15T23:30:00Z",
+    "involvedStudents": ["student-001", "student-002"],
+    "witnesses": ["student-003"],
+    "evidence": [
+      {
+        "type": "audio",
+        "description": "Audio recording of noise level",
+        "file": "audio_inc001_20240115.mp3"
+      }
+    ],
+    "actions": [
+      {
+        "action": "verbal_warning",
+        "description": "Verbal warning issued to residents",
+        "timestamp": "2024-01-15T23:45:00Z",
+        "takenBy": "ra-001"
+      }
+    ],
+    "sanctions": [],
+    "resolution": "Residents acknowledged violation and agreed to maintain quiet hours",
+    "resolvedAt": "2024-01-16T00:15:00Z",
+    "resolvedBy": "ra-001",
+    "notes": "First offense, educational approach taken",
+    "createdAt": "2024-01-15T23:30:00Z",
+    "updatedAt": "2024-01-16T00:15:00Z"
+  },
+  {
+    "id": "inc-002",
+    "title": "Unauthorized guest",
+    "description": "Student found with unauthorized overnight guest",
+    "category": "conduct",
+    "severity": "medium",
+    "status": "in-progress",
+    "hallId": "hall-002",
+    "roomId": "room-007",
+    "reportedBy": "ra-001",
+    "reportedAt": "2024-01-16T02:15:00Z",
+    "involvedStudents": ["student-003"],
+    "witnesses": ["student-004"],
+    "evidence": [
+      {
+        "type": "photo",
+        "description": "Photo of unauthorized guest",
+        "file": "photo_inc002_20240116.jpg"
+      }
+    ],
+    "actions": [
+      {
+        "action": "written_warning",
+        "description": "Written warning issued",
+        "timestamp": "2024-01-16T02:30:00Z",
+        "takenBy": "ra-001"
+      }
+    ],
+    "sanctions": [
+      {
+        "type": "probation",
+        "description": "30-day housing probation",
+        "startDate": "2024-01-16T00:00:00Z",
+        "endDate": "2024-02-15T00:00:00Z"
+      }
+    ],
+    "resolution": null,
+    "resolvedAt": null,
+    "resolvedBy": null,
+    "notes": "Student has been placed on housing probation",
+    "createdAt": "2024-01-16T02:15:00Z",
+    "updatedAt": "2024-01-16T02:30:00Z"
+  },
+  {
+    "id": "inc-003",
+    "title": "Property damage",
+    "description": "Intentional damage to hallway bulletin board",
+    "category": "conduct",
+    "severity": "high",
+    "status": "investigating",
+    "hallId": "hall-001",
+    "roomId": null,
+    "reportedBy": "facilities-001",
+    "reportedAt": "2024-01-17T08:00:00Z",
+    "involvedStudents": [],
+    "witnesses": [],
+    "evidence": [
+      {
+        "type": "photo",
+        "description": "Photo of damaged bulletin board",
+        "file": "photo_inc003_20240117.jpg"
+      }
+    ],
+    "actions": [],
+    "sanctions": [],
+    "resolution": null,
+    "resolvedAt": null,
+    "resolvedBy": null,
+    "notes": "Investigation ongoing to identify responsible party",
+    "createdAt": "2024-01-17T08:00:00Z",
+    "updatedAt": "2024-01-17T08:00:00Z"
+  },
+  {
+    "id": "inc-004",
+    "title": "Alcohol violation",
+    "description": "Underage drinking in room 102",
+    "category": "conduct",
+    "severity": "high",
+    "status": "resolved",
+    "hallId": "hall-002",
+    "roomId": "room-006",
+    "reportedBy": "ra-001",
+    "reportedAt": "2024-01-14T21:45:00Z",
+    "involvedStudents": ["student-005", "student-006"],
+    "witnesses": ["student-007"],
+    "evidence": [
+      {
+        "type": "photo",
+        "description": "Photo of alcohol containers",
+        "file": "photo_inc004_20240114.jpg"
+      }
+    ],
+    "actions": [
+      {
+        "action": "written_warning",
+        "description": "Written warning issued to both students",
+        "timestamp": "2024-01-14T22:00:00Z",
+        "takenBy": "ra-001"
+      },
+      {
+        "action": "parent_notification",
+        "description": "Parents notified of violation",
+        "timestamp": "2024-01-15T09:00:00Z",
+        "takenBy": "director-001"
+      }
+    ],
+    "sanctions": [
+      {
+        "type": "probation",
+        "description": "60-day housing probation",
+        "startDate": "2024-01-15T00:00:00Z",
+        "endDate": "2024-03-15T00:00:00Z"
+      },
+      {
+        "type": "community_service",
+        "description": "20 hours community service",
+        "startDate": "2024-01-20T00:00:00Z",
+        "endDate": "2024-02-20T00:00:00Z"
+      }
+    ],
+    "resolution": "Students completed community service and probation period",
+    "resolvedAt": "2024-03-15T00:00:00Z",
+    "resolvedBy": "director-001",
+    "notes": "Students completed all sanctions successfully",
+    "createdAt": "2024-01-14T21:45:00Z",
+    "updatedAt": "2024-03-15T00:00:00Z"
+  }
+]

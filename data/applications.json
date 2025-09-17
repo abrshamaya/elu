@@ -1,0 +1,190 @@
+[
+  {
+    "id": "app-001",
+    "studentId": "student-001",
+    "academicYear": "2024-2025",
+    "semester": "Fall",
+    "applicationType": "new",
+    "status": "pending",
+    "priority": "normal",
+    "preferences": {
+      "hallPreferences": ["hall-002", "hall-001", "hall-003"],
+      "roomTypePreferences": ["suite", "double", "single"],
+      "floorPreferences": ["any"],
+      "roommatePreferences": {
+        "hasRoommate": true,
+        "roommateId": "student-002",
+        "roommateName": "James Brown"
+      },
+      "specialRequests": "Would prefer a quiet floor"
+    },
+    "accommodations": {
+      "adaRequired": false,
+      "medicalAccommodations": [],
+      "dietaryRestrictions": ["Vegetarian"],
+      "otherNeeds": []
+    },
+    "deposit": {
+      "amount": 500,
+      "status": "pending",
+      "dueDate": "2024-02-15T00:00:00Z"
+    },
+    "submittedAt": "2024-01-15T10:30:00Z",
+    "reviewedAt": null,
+    "reviewedBy": null,
+    "notes": "",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "app-002",
+    "studentId": "student-002",
+    "academicYear": "2024-2025",
+    "semester": "Fall",
+    "applicationType": "new",
+    "status": "approved",
+    "priority": "normal",
+    "preferences": {
+      "hallPreferences": ["hall-002", "hall-001"],
+      "roomTypePreferences": ["suite", "double"],
+      "floorPreferences": ["any"],
+      "roommatePreferences": {
+        "hasRoommate": true,
+        "roommateId": "student-001",
+        "roommateName": "Emma Williams"
+      },
+      "specialRequests": ""
+    },
+    "accommodations": {
+      "adaRequired": false,
+      "medicalAccommodations": [],
+      "dietaryRestrictions": [],
+      "otherNeeds": []
+    },
+    "deposit": {
+      "amount": 500,
+      "status": "paid",
+      "dueDate": "2024-02-15T00:00:00Z",
+      "paidAt": "2024-01-20T14:22:00Z"
+    },
+    "submittedAt": "2024-01-15T10:35:00Z",
+    "reviewedAt": "2024-01-20T09:15:00Z",
+    "reviewedBy": "director-001",
+    "notes": "Application approved. Roommate preference confirmed.",
+    "createdAt": "2024-01-15T10:35:00Z",
+    "updatedAt": "2024-01-20T09:15:00Z"
+  },
+  {
+    "id": "app-003",
+    "studentId": "student-003",
+    "academicYear": "2024-2025",
+    "semester": "Fall",
+    "applicationType": "returning",
+    "status": "waitlist",
+    "priority": "high",
+    "preferences": {
+      "hallPreferences": ["hall-002"],
+      "roomTypePreferences": ["suite"],
+      "floorPreferences": ["2", "3"],
+      "roommatePreferences": {
+        "hasRoommate": false,
+        "roommateId": null,
+        "roommateName": null
+      },
+      "specialRequests": "Prefer quiet floor"
+    },
+    "accommodations": {
+      "adaRequired": false,
+      "medicalAccommodations": [],
+      "dietaryRestrictions": [],
+      "otherNeeds": []
+    },
+    "deposit": {
+      "amount": 500,
+      "status": "paid",
+      "dueDate": "2024-02-15T00:00:00Z",
+      "paidAt": "2024-01-18T16:45:00Z"
+    },
+    "submittedAt": "2024-01-16T08:20:00Z",
+    "reviewedAt": "2024-01-22T11:30:00Z",
+    "reviewedBy": "director-001",
+    "notes": "Placed on waitlist due to high demand for suite rooms.",
+    "createdAt": "2024-01-16T08:20:00Z",
+    "updatedAt": "2024-01-22T11:30:00Z"
+  },
+  {
+    "id": "app-004",
+    "studentId": "student-004",
+    "academicYear": "2024-2025",
+    "semester": "Fall",
+    "applicationType": "new",
+    "status": "rejected",
+    "priority": "normal",
+    "preferences": {
+      "hallPreferences": ["hall-003"],
+      "roomTypePreferences": ["apartment"],
+      "floorPreferences": ["any"],
+      "roommatePreferences": {
+        "hasRoommate": true,
+        "roommateId": "student-005",
+        "roommateName": "Olivia Wilson"
+      },
+      "specialRequests": ""
+    },
+    "accommodations": {
+      "adaRequired": true,
+      "medicalAccommodations": ["Wheelchair accessible"],
+      "dietaryRestrictions": [],
+      "otherNeeds": []
+    },
+    "deposit": {
+      "amount": 500,
+      "status": "refunded",
+      "dueDate": "2024-02-15T00:00:00Z",
+      "refundedAt": "2024-01-25T10:00:00Z"
+    },
+    "submittedAt": "2024-01-17T13:45:00Z",
+    "reviewedAt": "2024-01-25T09:30:00Z",
+    "reviewedBy": "director-001",
+    "notes": "Application rejected due to insufficient ADA-compliant apartment availability.",
+    "createdAt": "2024-01-17T13:45:00Z",
+    "updatedAt": "2024-01-25T09:30:00Z"
+  },
+  {
+    "id": "app-005",
+    "studentId": "student-005",
+    "academicYear": "2024-2025",
+    "semester": "Fall",
+    "applicationType": "new",
+    "status": "pending",
+    "priority": "normal",
+    "preferences": {
+      "hallPreferences": ["hall-003", "hall-002"],
+      "roomTypePreferences": ["apartment", "suite"],
+      "floorPreferences": ["any"],
+      "roommatePreferences": {
+        "hasRoommate": true,
+        "roommateId": "student-004",
+        "roommateName": "Alexander Miller"
+      },
+      "specialRequests": ""
+    },
+    "accommodations": {
+      "adaRequired": false,
+      "medicalAccommodations": [],
+      "dietaryRestrictions": ["Gluten-free"],
+      "otherNeeds": []
+    },
+    "deposit": {
+      "amount": 500,
+      "status": "pending",
+      "dueDate": "2024-02-15T00:00:00Z"
+    },
+    "submittedAt": "2024-01-18T15:20:00Z",
+    "reviewedAt": null,
+    "reviewedBy": null,
+    "notes": "",
+    "createdAt": "2024-01-18T15:20:00Z",
+    "updatedAt": "2024-01-18T15:20:00Z"
+  }
+]

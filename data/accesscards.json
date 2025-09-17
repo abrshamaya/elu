@@ -1,0 +1,171 @@
+[
+  {
+    "id": "card-001",
+    "studentId": "student-001",
+    "cardNumber": "ELU001234567890",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-001",
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-15T10:00:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T08:30:00Z",
+    "usageCount": 45,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2024-01-17T08:30:00Z"
+  },
+  {
+    "id": "card-002",
+    "studentId": "student-002",
+    "cardNumber": "ELU001234567891",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-001",
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-15T10:05:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T09:15:00Z",
+    "usageCount": 38,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-15T10:05:00Z",
+    "updatedAt": "2024-01-17T09:15:00Z"
+  },
+  {
+    "id": "card-003",
+    "studentId": "student-003",
+    "cardNumber": "ELU001234567892",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-16T09:00:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T07:45:00Z",
+    "usageCount": 22,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-16T09:00:00Z",
+    "updatedAt": "2024-01-17T07:45:00Z"
+  },
+  {
+    "id": "card-004",
+    "studentId": "student-004",
+    "cardNumber": "ELU001234567893",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-16T09:05:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T08:00:00Z",
+    "usageCount": 28,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-16T09:05:00Z",
+    "updatedAt": "2024-01-17T08:00:00Z"
+  },
+  {
+    "id": "card-005",
+    "studentId": "student-005",
+    "cardNumber": "ELU001234567894",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-16T09:10:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T06:30:00Z",
+    "usageCount": 31,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-16T09:10:00Z",
+    "updatedAt": "2024-01-17T06:30:00Z"
+  },
+  {
+    "id": "card-006",
+    "studentId": "student-006",
+    "cardNumber": "ELU001234567895",
+    "cardType": "student",
+    "status": "active",
+    "accessLevel": "full",
+    "permissions": [
+      "hall-002",
+      "common-areas",
+      "laundry",
+      "study-rooms"
+    ],
+    "issuedAt": "2024-01-16T09:15:00Z",
+    "expiresAt": "2024-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T05:45:00Z",
+    "usageCount": 19,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-16T09:15:00Z",
+    "updatedAt": "2024-01-17T05:45:00Z"
+  },
+  {
+    "id": "card-007",
+    "studentId": null,
+    "cardNumber": "ELU001234567896",
+    "cardType": "staff",
+    "status": "active",
+    "accessLevel": "admin",
+    "permissions": [
+      "all-halls",
+      "all-rooms",
+      "maintenance-areas",
+      "admin-areas"
+    ],
+    "issuedAt": "2024-01-01T00:00:00Z",
+    "expiresAt": "2025-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T10:30:00Z",
+    "usageCount": 156,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-17T10:30:00Z"
+  },
+  {
+    "id": "card-008",
+    "studentId": null,
+    "cardNumber": "ELU001234567897",
+    "cardType": "staff",
+    "status": "active",
+    "accessLevel": "facilities",
+    "permissions": [
+      "all-halls",
+      "maintenance-areas",
+      "utility-rooms"
+    ],
+    "issuedAt": "2024-01-01T00:00:00Z",
+    "expiresAt": "2025-12-31T23:59:59Z",
+    "lastUsed": "2024-01-17T11:15:00Z",
+    "usageCount": 89,
+    "createdBy": "admin-001",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-17T11:15:00Z"
+  }
+]

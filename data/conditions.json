@@ -1,0 +1,210 @@
+[
+  {
+    "id": "condition-001",
+    "moveInId": "movein-001",
+    "studentId": "student-001",
+    "roomId": "room-004",
+    "hallId": "hall-001",
+    "reportType": "move-in",
+    "status": "completed",
+    "inspectedAt": "2024-08-15T09:30:00Z",
+    "inspectedBy": "ra-001",
+    "inspectorName": "Michael Chen",
+    "roomCondition": {
+      "walls": "good",
+      "floor": "good",
+      "ceiling": "good",
+      "windows": "good",
+      "doors": "good",
+      "furniture": "good",
+      "electrical": "good",
+      "plumbing": "good",
+      "heating": "good",
+      "overall": "good"
+    },
+    "damages": [],
+    "photos": [
+      {
+        "filename": "room004_movein_001.jpg",
+        "description": "Room overview",
+        "timestamp": "2024-08-15T09:35:00Z"
+      },
+      {
+        "filename": "room004_movein_002.jpg",
+        "description": "Desk area",
+        "timestamp": "2024-08-15T09:36:00Z"
+      }
+    ],
+    "notes": "Room in excellent condition",
+    "studentSignature": "Emma Williams",
+    "staffSignature": "Michael Chen",
+    "createdAt": "2024-08-15T09:30:00Z",
+    "updatedAt": "2024-08-15T09:45:00Z"
+  },
+  {
+    "id": "condition-002",
+    "moveInId": "movein-002",
+    "studentId": "student-002",
+    "roomId": "room-004",
+    "hallId": "hall-001",
+    "reportType": "move-in",
+    "status": "completed",
+    "inspectedAt": "2024-08-15T10:15:00Z",
+    "inspectedBy": "ra-001",
+    "inspectorName": "Michael Chen",
+    "roomCondition": {
+      "walls": "good",
+      "floor": "good",
+      "ceiling": "good",
+      "windows": "good",
+      "doors": "good",
+      "furniture": "good",
+      "electrical": "good",
+      "plumbing": "good",
+      "heating": "good",
+      "overall": "good"
+    },
+    "damages": [],
+    "photos": [
+      {
+        "filename": "room004_movein_003.jpg",
+        "description": "Room overview",
+        "timestamp": "2024-08-15T10:20:00Z"
+      }
+    ],
+    "notes": "Room in excellent condition",
+    "studentSignature": "James Brown",
+    "staffSignature": "Michael Chen",
+    "createdAt": "2024-08-15T10:15:00Z",
+    "updatedAt": "2024-08-15T10:30:00Z"
+  },
+  {
+    "id": "condition-003",
+    "moveInId": "movein-003",
+    "studentId": "student-003",
+    "roomId": "room-007",
+    "hallId": "hall-002",
+    "reportType": "move-in",
+    "status": "completed",
+    "inspectedAt": "2024-08-16T08:45:00Z",
+    "inspectedBy": "ra-001",
+    "inspectorName": "Michael Chen",
+    "roomCondition": {
+      "walls": "good",
+      "floor": "good",
+      "ceiling": "good",
+      "windows": "good",
+      "doors": "good",
+      "furniture": "good",
+      "electrical": "good",
+      "plumbing": "good",
+      "heating": "good",
+      "overall": "good"
+    },
+    "damages": [],
+    "photos": [
+      {
+        "filename": "room007_movein_001.jpg",
+        "description": "Suite overview",
+        "timestamp": "2024-08-16T08:50:00Z"
+      },
+      {
+        "filename": "room007_movein_002.jpg",
+        "description": "Bedroom area",
+        "timestamp": "2024-08-16T08:51:00Z"
+      },
+      {
+        "filename": "room007_movein_003.jpg",
+        "description": "Bathroom",
+        "timestamp": "2024-08-16T08:52:00Z"
+      }
+    ],
+    "notes": "Suite in excellent condition",
+    "studentSignature": "Sophia Davis",
+    "staffSignature": "Michael Chen",
+    "createdAt": "2024-08-16T08:45:00Z",
+    "updatedAt": "2024-08-16T09:00:00Z"
+  },
+  {
+    "id": "condition-004",
+    "moveInId": null,
+    "studentId": "student-001",
+    "roomId": "room-004",
+    "hallId": "hall-001",
+    "reportType": "damage",
+    "status": "pending",
+    "inspectedAt": "2024-01-15T14:30:00Z",
+    "inspectedBy": "facilities-001",
+    "inspectorName": "David Rodriguez",
+    "roomCondition": {
+      "walls": "good",
+      "floor": "good",
+      "ceiling": "good",
+      "windows": "good",
+      "doors": "damaged",
+      "furniture": "good",
+      "electrical": "good",
+      "plumbing": "good",
+      "heating": "good",
+      "overall": "fair"
+    },
+    "damages": [
+      {
+        "item": "Door lock",
+        "description": "Lock mechanism not working properly",
+        "severity": "high",
+        "estimatedCost": 70.00,
+        "photos": ["door_lock_damage_001.jpg"]
+      }
+    ],
+    "photos": [
+      {
+        "filename": "door_lock_damage_001.jpg",
+        "description": "Damaged door lock",
+        "timestamp": "2024-01-15T14:35:00Z"
+      }
+    ],
+    "notes": "Door lock needs replacement",
+    "studentSignature": "Emma Williams",
+    "staffSignature": "David Rodriguez",
+    "createdAt": "2024-01-15T14:30:00Z",
+    "updatedAt": "2024-01-15T14:45:00Z"
+  },
+  {
+    "id": "condition-005",
+    "moveInId": "movein-005",
+    "studentId": "student-005",
+    "roomId": "room-007",
+    "hallId": "hall-002",
+    "reportType": "move-in",
+    "status": "completed",
+    "inspectedAt": "2024-08-17T14:20:00Z",
+    "inspectedBy": "ra-001",
+    "inspectorName": "Michael Chen",
+    "roomCondition": {
+      "walls": "good",
+      "floor": "good",
+      "ceiling": "good",
+      "windows": "good",
+      "doors": "good",
+      "furniture": "good",
+      "electrical": "good",
+      "plumbing": "good",
+      "heating": "good",
+      "overall": "good"
+    },
+    "damages": [],
+    "photos": [
+      {
+        "filename": "room007_movein_004.jpg",
+        "description": "Suite overview",
+        "timestamp": "2024-08-17T14:25:00Z"
+      }
+    ],
+    "notes": "Suite in excellent condition",
+    "studentSignature": "Olivia Wilson",
+    "staffSignature": "Michael Chen",
+    "createdAt": "2024-08-17T14:20:00Z",
+    "updatedAt": "2024-08-17T14:35:00Z"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "bed-001",
+    "roomId": "room-001",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-002",
+    "roomId": "room-001",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-003",
+    "roomId": "room-002",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-004",
+    "roomId": "room-002",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-005",
+    "roomId": "room-003",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-006",
+    "roomId": "room-004",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-001",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-007",
+    "roomId": "room-004",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-002",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-008",
+    "roomId": "room-005",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-009",
+    "roomId": "room-005",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-010",
+    "roomId": "room-006",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-011",
+    "roomId": "room-006",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-012",
+    "roomId": "room-006",
+    "bedNumber": "C",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-013",
+    "roomId": "room-006",
+    "bedNumber": "D",
+    "bedType": "Twin XL",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-014",
+    "roomId": "room-007",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-003",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-015",
+    "roomId": "room-007",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-004",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-016",
+    "roomId": "room-007",
+    "bedNumber": "C",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-005",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-017",
+    "roomId": "room-007",
+    "bedNumber": "D",
+    "bedType": "Twin XL",
+    "status": "assigned",
+    "assignedTo": "student-006",
+    "features": {
+      "adjustable": true,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-018",
+    "roomId": "room-008",
+    "bedNumber": "A",
+    "bedType": "Full",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": false,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-019",
+    "roomId": "room-008",
+    "bedNumber": "B",
+    "bedType": "Full",
+    "status": "available",
+    "features": {
+      "adjustable": true,
+      "loftable": false,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-020",
+    "roomId": "room-010",
+    "bedNumber": "A",
+    "bedType": "Twin XL",
+    "status": "on-hold",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "bed-021",
+    "roomId": "room-010",
+    "bedNumber": "B",
+    "bedType": "Twin XL",
+    "status": "on-hold",
+    "features": {
+      "adjustable": false,
+      "loftable": true,
+      "bunkable": false
+    },
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2024-01-15T00:00:00Z"
+  }
+]
